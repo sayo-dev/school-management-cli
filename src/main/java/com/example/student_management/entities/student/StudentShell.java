@@ -27,6 +27,11 @@ public class StudentShell {
         return studentService.getAllStudents();
     }
 
+    @ShellMethod(value = "Fetch all students with courses", key = path + "all/course")
+    public List<StudentsWithCourses> getAllStudentsWithCourses() {
+        return studentService.getStudentsWithCourses();
+    }
+
 
     @ShellMethod(value = "Show all commands", key = path + "help")
     public String commands() {
@@ -36,4 +41,5 @@ public class StudentShell {
                 student/all                    - View Students
                 """;
     }
+
 }

@@ -18,4 +18,8 @@ public class StudentService {
     public List<Student> getAllStudents() {
         return studentRepository.getAll();
     }
+
+    public List<StudentsWithCourses> getStudentsWithCourses() {
+        return studentRepository.getStudentsWithCourses();
+    }
 }
