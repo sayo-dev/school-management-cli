@@ -10,6 +10,6 @@ public class StudentService {
     private final StudentRepository studentRepository;
 
     public void createStudent(Student student) {
-        studentRepository.save(new Student(student.getName(), student.getEmail()));
+        studentRepository.save(student);
     }
 }

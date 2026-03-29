@@ -1,20 +1,22 @@
 package com.example.student_management.student;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.shell.standard.ShellComponent;
-import org.springframework.shell.standard.ShellMethod;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
 
-@ShellComponent
 @RequiredArgsConstructor
+@RestController
 public class StudentController {
 
     private final StudentService studentService;
 
-    @ShellMethod(value = "Create a student")
-    public String createStudent(Student student){
+    @PostMapping("/save")
+    public String createStudent(@RequestBody Student student) {
+
         studentService.createStudent(student);
 
-        return "Student added";
-
+        return "User saved successfully";
     }
+
 }
