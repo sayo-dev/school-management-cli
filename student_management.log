@@ -11,3 +11,10 @@
 1774814356551:course/help
 1774814387884:course/all
 1774815101222:student/create "bayo" "bobob@yopmail.com"
+1774815437756:student/all
+1774818235768:enroll/user 2 3
+1774818275801:student/create "bayo" "bayo@gmail.com"
+1774818299530:course/create "biology"
+1774818309353:student/all
+1774818318676:course/all
+1774818326276:enroll/user 1 1
