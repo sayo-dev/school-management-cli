@@ -1,7 +1,9 @@
-package com.example.student_management.student;
+package com.example.student_management.entities.student;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
+
+import java.util.List;
 
 @RequiredArgsConstructor
 @Service
@@ -11,5 +13,9 @@ public class StudentService {
 
     public void createStudent(Student student) {
         studentRepository.save(student);
+    }
+
+    public List<Student> getAllStudents() {
+        return studentRepository.getAll();
     }
 }

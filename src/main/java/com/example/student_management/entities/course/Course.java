@@ -1,4 +1,4 @@
-package com.example.student_management.course;
+package com.example.student_management.entities.course;
 
 import lombok.*;
 
@@ -7,9 +7,14 @@ import lombok.*;
 @Getter
 @Setter
 @Builder
+@ToString
 public class Course {
 
     private Long id;
 
     private String title;
+
+    public Course(String title){
+        this.title = title;
+    }
 }

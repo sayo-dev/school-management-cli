@@ -1,8 +1,6 @@
-package com.example.student_management.student;
+package com.example.student_management.entities.student;
 
 import jakarta.annotation.PostConstruct;
-import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 
@@ -38,9 +36,5 @@ public class StudentRepository {
                 ));
     }
 
-    @PostConstruct
-    public void initTable() {
-        jdbcTemplate.execute("CREATE TABLE IF NOT EXISTS student (id BIGINT AUTO_INCREMENT PRIMARY KEY, email VARCHAR(255), name VARCHAR(255))");
-    }
 
 }

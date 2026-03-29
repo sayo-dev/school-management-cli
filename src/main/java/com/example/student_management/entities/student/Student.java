@@ -1,4 +1,4 @@
-package com.example.student_management.student;
+package com.example.student_management.entities.student;
 
 import lombok.*;
 
@@ -6,6 +6,7 @@ import lombok.*;
 @Getter
 @Setter
 @Builder
+@ToString
 public class Student {
 
     private Long id;
